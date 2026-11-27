@@ -615,7 +615,7 @@ if (ua.includes("Locket")) {
                 section: "🎨🎨🎨🎨🎨🎨",
                 items: [
                     {
-                        overlay_id: "caption:nca",
+                        overlay_id: "caption:NVMT",
                         source: "remote",
                         caption: {
                             background: { colors: ["#B8E7FF", "#A8F5D0", "#DCCBFF"] },
@@ -623,6 +623,18 @@ if (ua.includes("Locket")) {
                             text: "NVMT",
                             text_color: "#183153",
                             type: "static_content"
+                        }
+                    },
+                    {   
+                        overlay_id: "caption:DANG GHEN !!! ",
+                        source: "remote",
+                        caption: {
+                            background: { colors: ["#D50000", "#FF6D00"] },
+                            icon: { data: "💢", type: "emoji" },
+                            max_lines: 1,
+                            text: "ĐANG GHEN !!!",
+                            text_color: "#FFFFFF",
+                            type: "static_content"    
                         }
                     },
                     {
